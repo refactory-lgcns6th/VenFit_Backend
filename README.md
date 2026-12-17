@@ -1,4 +1,4 @@
-# VenFit_Backend
+# venfit-backend
 
 사내 벤핏 백엔드 API. Spring Boot 4.2, Java 25, PostgreSQL 16.
 
