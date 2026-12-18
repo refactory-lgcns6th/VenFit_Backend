@@ -35,3 +35,5 @@ out/
 
 ### VS Code ###
 .vscode/
+/gpt_venfit_docs/
+/AGENTS.md
